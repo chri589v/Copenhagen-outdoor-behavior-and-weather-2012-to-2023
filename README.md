@@ -1,4 +1,4 @@
-# Copenhagen Outdoor Behavior and Weather from 2012 to 2023
+# Copenhagen Outdoor Behavior and Weather From 2012 to 2023
 
 This project examines outdoor behavior in Copenhagen. The repository includes original and processed datasets, as well as code and two descriptive visualizations. The repository only contains data for which permission to share publicly has been granted.
 
