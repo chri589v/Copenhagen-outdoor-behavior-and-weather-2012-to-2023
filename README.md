@@ -21,7 +21,7 @@ and visualizations from a project examining outdoor behavior in Copenhagen.
 
 ### Duration of Copenhageners' stay
 
-![Duration of Copenhageners' stay](kk/kk_urban_dev_data/duration%20of%20Copenhageners%27%20stay%20graph.png)
+![Duration of Copenhageners' stay](kk/kk_urban_dev_data/Duration%20of%20Copenhageners%27%20stay%20graph.png)
 
 ### Copenhageners' satisfaction with being a pedestrian in their local area
 
