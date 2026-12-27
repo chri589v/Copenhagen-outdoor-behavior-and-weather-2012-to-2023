@@ -1,21 +1,25 @@
-# Copenhagen Outdoor Behavior (2012–2023)
+# Copenhagen Outdoor Behavior and Weather from 2012 to 2023
 
-This repository contains code, processed datasets, and visualizations from a project examining outdoor behavior in Copenhagen between 2012 and 2023.
+This repository contains original and processed datasets, Python code,
+and visualizations from a project examining outdoor behavior in Copenhagen.
 
-## Data
+## Data and attribution
 
-The project uses data from:
-- City of Copenhagen: City Life, Pedestrian, and Traffic datasets
-- Danish Meteorological Institute (DMI): Weather data
-- Aarhus University (DCE): Air pollution data
+- **City Life and Pedestrian data:** Provided by the City of Copenhagen (KK).
+  The municipality permits public sharing, provided it is credited as the source.
 
-The air pollution dataset is not publicly available due to
-sharing restrictions imposed by DCE.
+- **Traffic data:** Provided by the City of Copenhagen (KK).
+  The dataset is the municipality's extract from TU data.
+  Please cite the City of Copenhagen and acknowledge TU as the underlying source.
 
-## Methods
+- **Weather data:** Retrieved from the Danish Meteorological Institute (DMI).
+  Please credit DMI when reusing the data. If collecting additional data through
+  DMI's Open Data API, respect the rate limit of 500 requests per 5 seconds.
+  DMI recommends using `opendataapi.dmi.dk` as the API hostname.
 
-Data were collected, cleaned, processed, and analyzed primarily
-using Python, with some processing in Microsoft Excel.
+- **Air pollution data:** Provided by the Danish Centre for Environment and
+  Energy (DCE) at Aarhus University. These data are not publicly available
+  in this repository due to sharing restrictions imposed by DCE.
 
 ## Visualizations
 
@@ -25,9 +29,9 @@ using Python, with some processing in Microsoft Excel.
 
 ### Duration of Copenhageners' stay
 
-![Duration of outdoor stay](kk/kk_urban_dev_data/Duration%20of%20Copenhageners%27%20stay%20graph.png)
+![20of%20Copenhageners%27%20stay%20graph.png
 
 ## Documentation
 
-The accompanying Data Report describes the data sources,
-methodology, processing decisions, and limitations in detail.
+For detailed explanations of data collection, processing, methodological
+decisions, and limitations, please refer to the accompanying Data Report.
