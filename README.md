@@ -17,19 +17,15 @@ and visualizations from a project examining outdoor behavior in Copenhagen.
   DMI's Open Data API, respect the rate limit of 500 requests per 5 seconds.
   DMI recommends using `opendataapi.dmi.dk` as the API hostname.
 
-- **Air pollution data:** Provided by the Danish Centre for Environment and
-  Energy (DCE) at Aarhus University. These data are not publicly available
-  in this repository due to sharing restrictions imposed by DCE.
-
 ## Visualizations
+
+### Duration of Copenhageners' stay
+
+![Duration of Copenhageners' stay](kk/kk_urban_dev_data/duration%20of%20Copenhageners%27%20stay%20graph.png)
 
 ### Copenhageners' satisfaction with being a pedestrian in their local area
 
 ![Pedestrian satisfaction](kk/kk_urban_dev_data/Copenhageners%27%20satisfaction%20with%20being%20a%20pedestrian%20in%20their%20local%20area%20graph.png)
-
-### Duration of Copenhageners' stay
-
-![20of%20Copenhageners%27%20stay%20graph.png
 
 ## Documentation
 
