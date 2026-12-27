@@ -2,6 +2,14 @@
 
 This project examines outdoor behavior in Copenhagen. The repository includes original and processed datasets, as well as code and two descriptive visualizations. The repository only contains data for which permission to share publicly has been granted.
 
+## Key variables
+
+- Outdoor durations: estimated mean hours spent at parks/nature areas and harbor baths/beaches during summer
+- `mean_pedestrian_satisfaction`: estimated annual mean score (from 1–5)
+- `car`: millions of (person) kilometers traveled by car per weekday
+- `mean_temp`: mean summer temperature (in °C).
+- `rainy_days`: days with ≥1 mm precipitation during summer
+
 ## Data and attribution
 
 - **City Life and Pedestrian data:** Provided by the City of Copenhagen (KK).
