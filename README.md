@@ -1,21 +1,19 @@
 # Copenhagen Outdoor Behavior and Weather from 2012 to 2023
 
-This repository contains original and processed datasets, Python code,
-and visualizations from a project examining outdoor behavior in Copenhagen.
+This project examines outdoor behavior in Copenhagen. The repository includes original and processed datasets, as well as code and two descriptive visualizations. The repository only contains data for which permission to share publicly has been granted.
 
 ## Data and attribution
 
 - **City Life and Pedestrian data:** Provided by the City of Copenhagen (KK).
-  The municipality permits public sharing, provided it is credited as the source.
+  The city allows public sharing, provided it is credited as the source.
 
 - **Traffic data:** Provided by the City of Copenhagen (KK).
-  The dataset is the municipality's extract from TU data.
-  Please cite the City of Copenhagen and acknowledge TU as the underlying source.
+  The dataset is KK's extract from TU data. Please cite KK while acknowledging TU as the original source.
 
 - **Weather data:** Retrieved from the Danish Meteorological Institute (DMI).
-  Please credit DMI when reusing the data. If collecting additional data through
-  DMI's Open Data API, respect the rate limit of 500 requests per 5 seconds.
-  DMI recommends using `opendataapi.dmi.dk` as the API hostname.
+  If you want to reuse the data, please credit DMI. And if you want to collect additional or different data through
+  DMI's Open Data API, make sure to respect DMI's rate limit of 500 requests per 5 seconds.
+  DMI also recommends using `opendataapi.dmi.dk` as the hostname.
 
 ## Visualizations
 
@@ -29,5 +27,4 @@ and visualizations from a project examining outdoor behavior in Copenhagen.
 
 ## Documentation
 
-For detailed explanations of data collection, processing, methodological
-decisions, and limitations, please refer to the accompanying Data Report.
+Please refer to the Data Report for a detailed explanation of how data were collected, processed and analyzed. The Data Report also outlines methodological decisions and limitations.
